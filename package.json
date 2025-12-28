@@ -1,0 +1,29 @@
+{
+  "name": ".",
+  "module": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "bun --env-file=.env server.js",
+    "prepare": "bun --env-file=.env prepare.js"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@huggingface/transformers": "^3.8.1",
+    "@langchain/community": "^1.1.1",
+    "@langchain/core": "^1.1.8",
+    "@langchain/openai": "^1.2.0",
+    "@langchain/pinecone": "^1.0.1",
+    "@langchain/textsplitters": "^1.0.1",
+    "@pinecone-database/pinecone": "^6.1.3",
+    "@xenova/transformers": "^2.17.2",
+    "cors": "^2.8.5",
+    "express": "^5.2.1",
+    "groq-sdk": "^0.37.0",
+    "pdf-parse": "^1.1.4"
+  }
+}
